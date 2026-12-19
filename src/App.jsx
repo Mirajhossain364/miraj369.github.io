@@ -549,7 +549,6 @@ const Story = () => {
         <p className="mt-3 text-[15px] text-muted leading-relaxed">{story.description}</p>
         <p className="mt-4 font-mono text-xs text-faint flex flex-wrap gap-x-2 gap-y-1">
           <span className="whitespace-nowrap">Animated short · {runtime}</span>
-          <span className="whitespace-nowrap">· {story.credit}</span>
         </p>
       </Reveal>
 
